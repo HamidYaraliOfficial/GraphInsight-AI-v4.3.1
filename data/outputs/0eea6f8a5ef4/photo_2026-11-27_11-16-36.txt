@@ -1,0 +1,33 @@
+GraphInsight AI — photo_2026-11-27_11-16-36
+============================================================
+
+[PAM] starts at (0.1557 mm, 1.604 N) and ends at (0.6268 mm, 35.51 N). Maximum Force = 36.13 N at Displacement = 0.6176 mm. Behaviour: increasing; max slope 110.3 at x = 0.5906. Area under curve (trapezoidal) = 7.673.
+  Best approximate model: Polynomial (deg 4) — y = -1325.83·x⁴ + 2181.31·x³ − 1191.28·x² + 317.301·x − 27.0825 (R² = 0.99914, RMSE = 0.3397). Empirical approximation only.
+[PAMCZ3%] starts at (0.08216 mm, 0.3646 N) and ends at (0.6303 mm, 39.26 N). Maximum Force = 39.37 N at Displacement = 0.6234 mm. Behaviour: increasing; max slope 115.5 at x = 0.5911. Area under curve (trapezoidal) = 8.155.
+  Best approximate model: Cubic — y = -136.383·x³ + 252.274·x² − 46.0221·x + 2.74264 (R² = 0.99987, RMSE = 0.1547). Empirical approximation only.
+[PAMCZ1%] starts at (0.04769 mm, 0.2917 N) and ends at (0.574 mm, 39.15 N). Maximum Force = 39.15 N at Displacement = 0.574 mm. Behaviour: increasing; max slope 122.8 at x = 0.5395. Area under curve (trapezoidal) = 7.682.
+  Best approximate model: Gaussian — y = 53.9995·exp(−(x − 0.777809)² / (2·0.279373²)) − 1.80826 (R² = 0.99986, RMSE = 0.1484). Empirical approximation only.
+[PA] starts at (0.002874 mm, 0.03646 N) and ends at (0.8038 mm, 8.895 N). Maximum Force = 9.807 N at Displacement = 0.7969 mm. Behaviour: non-monotonic; max slope 57.22 at x = 0.7412. Area under curve (trapezoidal) = 1.135.
+  2 local maxima detected (possible oscillation, serration or noise).
+  Best approximate model: Gaussian — y = 9.39422·exp(−(x − 0.821938)² / (2·0.102523²)) + 0.115729 (R² = 0.99773, RMSE = 0.16). Empirical approximation only.
+Ranking by maximum value: PAMCZ3% > PAMCZ1% > PAM > PA.
+Ranking by area under curve: PAMCZ3% > PAMCZ1% > PAM > PA.
+PAM and PAMCZ3% intersect 1 time(s), first at x ≈ 0.3546.
+PAMCZ3% and PA intersect 1 time(s), first at x ≈ 0.1049.
+Limitations: values are reconstructed from the image (raster); precision is bounded by resolution, line width and calibration. Overlapping curves and the legend region may hide parts of the data.
+
+---- فارسی ----
+[PAM] از نقطه (0.1557، 1.604) شروع و در (0.6268، 35.51) پایان می‌یابد. بیشینه 36.13 N در x = 0.6176 است. رفتار: صعودی؛ بیشترین شیب 110.3 در x = 0.5906. مساحت زیر منحنی (ذوزنقه‌ای) = 7.673.
+  بهترین مدل تقریبی: Polynomial (deg 4) — R² = 0.99914، RMSE = 0.3397. این معادله صرفاً تقریب تجربی است.
+[PAMCZ3%] از نقطه (0.08216، 0.3646) شروع و در (0.6303، 39.26) پایان می‌یابد. بیشینه 39.37 N در x = 0.6234 است. رفتار: صعودی؛ بیشترین شیب 115.5 در x = 0.5911. مساحت زیر منحنی (ذوزنقه‌ای) = 8.155.
+  بهترین مدل تقریبی: Cubic — R² = 0.99987، RMSE = 0.1547. این معادله صرفاً تقریب تجربی است.
+[PAMCZ1%] از نقطه (0.04769، 0.2917) شروع و در (0.574، 39.15) پایان می‌یابد. بیشینه 39.15 N در x = 0.574 است. رفتار: صعودی؛ بیشترین شیب 122.8 در x = 0.5395. مساحت زیر منحنی (ذوزنقه‌ای) = 7.682.
+  بهترین مدل تقریبی: Gaussian — R² = 0.99986، RMSE = 0.1484. این معادله صرفاً تقریب تجربی است.
+[PA] از نقطه (0.002874، 0.03646) شروع و در (0.8038، 8.895) پایان می‌یابد. بیشینه 9.807 N در x = 0.7969 است. رفتار: غیریکنوا؛ بیشترین شیب 57.22 در x = 0.7412. مساحت زیر منحنی (ذوزنقه‌ای) = 1.135.
+  2 بیشینه محلی یافت شد (نوسان، دندانه‌دار بودن یا نویز احتمالی).
+  بهترین مدل تقریبی: Gaussian — R² = 0.99773، RMSE = 0.16. این معادله صرفاً تقریب تجربی است.
+رتبه‌بندی بر اساس بیشینه: PAMCZ3% > PAMCZ1% > PAM > PA.
+رتبه‌بندی بر اساس مساحت زیر منحنی: PAMCZ3% > PAMCZ1% > PAM > PA.
+PAM و PAMCZ3% 1 بار یکدیگر را قطع می‌کنند؛ اولین تقاطع در x ≈ 0.3546.
+PAMCZ3% و PA 1 بار یکدیگر را قطع می‌کنند؛ اولین تقاطع در x ≈ 0.1049.
+محدودیت‌ها: مقادیر از تصویر بازسازی شده‌اند؛ دقت به وضوح تصویر، ضخامت خط و کالیبراسیون محدود است. همپوشانی منحنی‌ها و ناحیه راهنما ممکن است بخشی از داده را پنهان کند.
